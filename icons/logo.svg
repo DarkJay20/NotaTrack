@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>NotaTrack — music note and checkmark</title>
+<rect width="512" height="512" fill="#FF7900"/>
+<g transform="translate(-8 8)" fill="#111111">
+<ellipse cx="197" cy="326" rx="56" ry="37" transform="rotate(-18 197 326)"/>
+<path d="M246 321 V166 L293 213 L367 139" fill="none" stroke="#111111" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
