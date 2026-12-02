@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Your personal numbered nota collection and usage tracker.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>NotaTrack</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NotaTrack home"><img class="brand-icon" src="./icons/icon-192.png" alt="" width="46" height="46"><span>Nota<span class="accent">Track</span><small>Personal collection</small></span></a>
+      <nav class="desktop-nav" id="desktop-nav"></nav>
+      <div class="side-bottom"><span class="local-dot"></span> Stored on this device</div>
+    </aside>
+    <main class="main" id="main" tabindex="-1"><div class="loading">Opening your collection…</div></main>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+  <input id="restore-file" type="file" accept="application/json,.json" hidden>
+  <noscript>NotaTrack requires JavaScript to run.</noscript>
+</body>
+</html>
