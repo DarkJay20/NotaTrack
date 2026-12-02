@@ -139,7 +139,6 @@ small{font-size:.8rem}
 .page-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
 .page-controls .btn{min-height:40px}
 .mini-grid{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
-.install-row[hidden]{display:none}
 .danger-text{color:var(--danger)}
 @media(min-width:900px){.home-layout{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
 .home-layout .section{margin-top:0}
